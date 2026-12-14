@@ -2,7 +2,7 @@
 
 **Personal Finance | Privacy-focused product development | Product documentation**
 
-Qash Compass is a personal finance application created by Jerry Patrick under Vantage Data Media. Its positioning centres on offline use and local storage. This showcase describes the public-facing product only; it does not contain application source code or the private website repository.
+Qash Compass is a personal finance application created by Jerry Patrick under Vantage Data Media. Its positioning centres on offline use and local storage. This showcase describes the public-facing product only; it does not contain application source code or the [website source](https://github.com/Nze-Jerry/qash-compass-website).
 
 [Official website](https://qash-compass.pages.dev/) · [Privacy policy](https://qash-compass.pages.dev/privacy/)
 
